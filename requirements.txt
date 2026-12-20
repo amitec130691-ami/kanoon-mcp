@@ -1,1 +1,3 @@
-az acr show -n meraacr --query loginServer -o tsv
+mcp[cli]>=1.12,<2
+httpx>=0.27
+uvicorn>=0.30
