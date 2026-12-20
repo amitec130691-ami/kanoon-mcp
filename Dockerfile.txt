@@ -1,0 +1,1 @@
+az acr show -n meraacr --query loginServer -o tsv
